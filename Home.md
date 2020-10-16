@@ -1,5 +1,5 @@
 # Wiki Home Page: Faizan Ahsan ID: 21902249
-## BSc Cyber Security
+## BSC Computing
 From an early age I’ve always been deeply interested in computing. It was my dad, introducing me to the computer systems at his work place that first sparked this interest. I can always remember the feeling of wanting to know just how computers worked, why they worked and what else they could do...
 ## CO452 Lesson : Friday 9-12 with Andrew 
 ## Course Work Assessment Part A
